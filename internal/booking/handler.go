@@ -10,7 +10,7 @@ import (
 	"github.com/sikozonpc/cinema/internal/auth"
 	"github.com/sikozonpc/cinema/internal/realtime"
 	"github.com/sikozonpc/cinema/internal/utils"
-)
+) 
 
 type handler struct {
 	svc                *Service
